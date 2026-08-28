@@ -51,5 +51,6 @@ SQL и Power BI проект, анализирующий результаты FC
 
 
 
-<img width="1139" height="634" alt="image" src="https://github.com/user-attachments/assets/c021f5ec-dfcd-4ea8-bafa-996016f9e900" />
+<img width="1133" height="595" alt="image" src="https://github.com/user-attachments/assets/0c30eb24-914a-48d8-a855-473311a7ee31" />
+
 
