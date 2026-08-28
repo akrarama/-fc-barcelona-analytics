@@ -48,3 +48,8 @@ SQL и Power BI проект, анализирующий результаты FC
 ## Автор
 
 Проект выполнен в рамках самостоятельного обучения SQL и BI-аналитике.
+
+
+
+<img width="1139" height="634" alt="image" src="https://github.com/user-attachments/assets/c021f5ec-dfcd-4ea8-bafa-996016f9e900" />
+
